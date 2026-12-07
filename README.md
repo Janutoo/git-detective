@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/header.svg" alt="git-detective: finds hotspots in Git history. Example output of git-detective hotspots." width="100%" />
+</p>
+
 # Git Detective
 
 [![CI](https://github.com/Janutoo/git-detective/actions/workflows/ci.yml/badge.svg)](https://github.com/Janutoo/git-detective/actions/workflows/ci.yml)
